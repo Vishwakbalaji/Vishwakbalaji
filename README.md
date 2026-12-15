@@ -1,15 +1,72 @@
-# 👋 Hi, I’m Vishwak Balaji
+Hi, I'm Vishwak Balaji 👋
+AI Engineer | Generative AI | Agentic AI | Data Science
 
-🎓 A recent Master's graduate in **Data Science and Analytics** with 2 years of professional experience as a **Data Analyst**.
+Building evidence-grounded AI systems, intelligent workflows and data-driven solutions.
+LinkedIn
 
-🚀 I specialize in **machine learning, forecasting, data visualization**, and building scalable solutions using **Python, SQL, TensorFlow, Azure**, and **Power BI**.
+GitHub
 
-📊 Passionate about solving real-world problems using data — from predictive modeling and statistical analysis to deploying intelligent analytics dashboards.
 
-📁 Check out my latest projects, including:
-- 🔗 [Restaurant Sales Forecasting (ML + DL + TS)](https://github.com/Vishwakbalaji/Deep-Learning-Reboot-Project)
-- 💡 Data Quality Automation Platform
-- ⚙️ IoT Predictive Maintenance Model
+🇦🇪 Open to opportunities in Dubai, Abu Dhabi & Sharjah
 
-📬 I’m actively looking for full-time roles in **Data Science, Machine Learning, or Analytics**.  
-Let’s connect: [LinkedIn →](https://www.linkedin.com/in/vishwak-balaji-8a384018a/)
+About Me
+AI Engineer with 3+ years of professional experience and a Master's degree in Data Science and Analytics from Florida Atlantic University, USA.
+Technical Expertise
+Generative & Agentic AI
+Azure OpenAI
+
+LangChain
+
+LangGraph
+
+RAG
+
+
+Programming & Machine Learning
+Python
+
+SQL
+
+XGBoost
+
+Scikit-learn
+
+Pandas
+
+NumPy
+
+
+Cloud & Data Engineering
+Microsoft Azure
+
+Databricks
+
+PySpark
+
+
+Application Development
+FastAPI
+
+Docker
+
+Git
+
+Streamlit
+
+
+
+Professional Impact
++30%
+AI response accuracy
+−40%
+Document-processing time
+~85%
+Forecasting accuracy
++35%
+Data quality improvement
+
+Team-reported professional outcomes.
+Career Focus
+🇦🇪 United Arab Emirates — Dubai, Abu Dhabi & Sharjah
+
+AI Engineering • Generative AI • Agentic AI • Data Science • Machine Learning
